@@ -46,5 +46,3 @@ By the way Transient 0.2.0 is due soon too.
 And finally I plan to release Magit 3.0.0 in February.  The first
 Magit-Section release will happen at the same time and it will be
 named 3.0.0 too.
-
-{% include donate-tiny.md %}
