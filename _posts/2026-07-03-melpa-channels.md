@@ -350,6 +350,4 @@ of these packages and projects are my only income, so if you benefit
 from my work and can afford it, please consider making a
 contribution. — Thanks!
 
-{%include donate-main.md %}
-
 <br/><br/>***Comments on [Reddit][rel-reddit].***

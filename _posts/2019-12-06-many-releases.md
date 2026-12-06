@@ -124,5 +124,3 @@ I also performed some other maintenance tasks.
   become much rarer lately, so I decided to do some marketing.  In my
   experience many users are happy to donate, but need a few friendly
   nudges until they actually do, so:
-
-{% include donate-main.md %}

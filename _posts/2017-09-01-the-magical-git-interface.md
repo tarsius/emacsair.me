@@ -212,7 +212,3 @@ on the cursor's position.  (In cases when the user wishes to act on
 something other than the thing under the cursor or if s/he wants to
 fine-tune the behavior using certain `git` arguments explicitly, then
 that is of course also possible.)
-
-{% include donate-main.md %}
-
-<br><br>

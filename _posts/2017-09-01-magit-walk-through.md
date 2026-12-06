@@ -582,6 +582,4 @@ In that popup you can see the values of some important Git variables
 concerning the current branch.  The values obviously can be changed
 using the shown keys.
 
-{% include donate-main.md %}
-
 <br><br>Footnotes:
