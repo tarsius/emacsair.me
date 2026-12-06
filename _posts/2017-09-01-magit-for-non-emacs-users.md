@@ -5,8 +5,8 @@ date: 2017-09-01 16:32:00 +0200
 categories: [magit, magit-campaign]
 ---
 
-[a-visual]:     /2017/09/01/magit-walk-through#start
-[articles]:     /2017/09/01/campaign-articles#start
+[a-visual]:     /2017/09/01/magit-walk-through/#start
+[articles]:     /2017/09/01/campaign-articles/#start
 [campaign]:     https://www.kickstarter.com/projects/1681258897/its-magit-the-magical-git-client?ref=a4ifug
 [ncurses]:      https://en.wikipedia.org/wiki/Ncurses
 

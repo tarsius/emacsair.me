@@ -19,7 +19,7 @@ package and it still is maintained in the same repository, but now it
 can be used by other packages that have nothing to do with Magit,
 *without* having to depend on Magit.
 
-The new [Magit-Section](https://docs.magit.vc/magit-section) manual
+The new [Magit-Section](https://docs.magit.vc/magit-section/) manual
 is intended for package developers.  A [Magit Section
 Tutorial](https://github.com/magit/magit/wiki/Magit-Section-Tutorial)
 is also available.  Unfortunately both documents are still far from
@@ -36,7 +36,7 @@ then was released separately so that other packages could use it.
 
 That package however came with scary warnings about it going to be
 deprecated eventually and in fact that has happened a year ago when I
-released [Transient](/2019/02/14/transient-0.1) but I still maintain
+released [Transient](/2019/02/14/transient-0.1/) but I still maintain
 Magit-Popup and would fix bugs if any were reported.  I intend to do
 the same for Magit-Section, so I skip the warning this time and you
 can use it in confidence.

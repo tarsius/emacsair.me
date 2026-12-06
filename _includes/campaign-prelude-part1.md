@@ -1,5 +1,5 @@
 [Magit]:        https://magit.vc
-[Emacs]:        https://www.gnu.org/software/emacs
+[Emacs]:        https://www.gnu.org/software/emacs/
 [Git]:          https://git-scm.com
 
 ### What is Magit?

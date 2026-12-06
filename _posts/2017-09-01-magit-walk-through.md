@@ -5,7 +5,7 @@ date: 2017-09-01 16:30:00 +0200
 categories: [magit, magit-campaign]
 ---
 
-[a-magical]:    /2017/09/01/the-magical-git-interface#start
+[a-magical]:    /2017/09/01/the-magical-git-interface/#start
 
 [Magit]:        https://magit.vc
 

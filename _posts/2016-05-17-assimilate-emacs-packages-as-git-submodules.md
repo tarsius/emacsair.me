@@ -163,10 +163,10 @@ to wait until the above issue has been fully addressed. [*Update:*
 Even though those issues have not been fully addressed yet, I have
 created such a starter-git, named [`emacs.g`].]
 
-[20160416]:       /2016/04/16/re-introducing-the-emacsmirror
+[20160416]:       /2016/04/16/re-introducing-the-emacsmirror/
 
 [repo]:           https://github.com/emacscollective/borg
-[manual]:         https://docs.emacsmirror.org/borg
+[manual]:         https://docs.emacsmirror.org/borg/
 
 [`auto-compile`]: https://github.com/emacscollective/auto-compile
 [`emacs.g`]:      https://github.com/emacscollective/emacs.g

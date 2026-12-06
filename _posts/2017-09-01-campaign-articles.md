@@ -6,14 +6,14 @@ categories: [magit, magit-campaign]
 ---
 
 [homepage]:     https://magit.vc
-[blogposts]:    https://magit.vc/blogs
-[manual]:       https://docs.magit.vc/magit
-[quotes]:       https://magit.vc/quotes
-[screencasts]:  https://magit.vc/screencasts
+[blogposts]:    https://magit.vc/blogs/
+[manual]:       https://docs.magit.vc/magit/
+[quotes]:       https://magit.vc/quotes/
+[screencasts]:  https://magit.vc/screencasts/
 
-[a-visual]:     /2017/09/01/magit-walk-through#start
-[a-magical]:    /2017/09/01/the-magical-git-interface#start
-[a-nonemacs]:   /2017/09/01/magit-for-non-emacs-users#start
+[a-visual]:     /2017/09/01/magit-walk-through/#start
+[a-magical]:    /2017/09/01/the-magical-git-interface/#start
+[a-nonemacs]:   /2017/09/01/magit-for-non-emacs-users/#start
 [campaign]:     https://www.kickstarter.com/projects/1681258897
 
 # Articles about Magit and the fundraiser

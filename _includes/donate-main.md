@@ -26,7 +26,7 @@
            alt="Sponsor my work using Liberapay"
            src="https://magit.vc/assets/donate/liberapay-50px.png"></a>
     <br>
-    <a href="https://opencollective.com/magit/">
+    <a href="https://opencollective.com/magit">
       <img title="Sponsor my work using Opencollective"
            alt="Sponsor my work using Opencollective"
            src="https://magit.vc/assets/donate/opencollective-50px.png"></a>
@@ -36,6 +36,6 @@
            alt="Sponsor my work using PayPal"
            src="https://magit.vc/assets/donate/paypal-50px.png"></a>
     <br>
-    <a href="https://magit.vc/donate">Some alternative donation options are available</a>.
+    <a href="https://magit.vc/donate/">Some alternative donation options are available</a>.
   </div>
 </div>

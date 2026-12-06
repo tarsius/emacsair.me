@@ -7,7 +7,7 @@ layout: page
     <li>
       <span class="post-meta">{{ post.date | date: "%-d. %B %Y" }}</span>
       <h2>
-        <a class="post-link" href="{{ post.url | remove: '/index.html' }}">{{ post.title }}</a>
+        <a class="post-link" href="{{ post.url | remove: 'index.html' }}">{{ post.title }}</a>
       </h2>
     </li>
     {% endfor %}

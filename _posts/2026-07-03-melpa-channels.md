@@ -8,7 +8,7 @@ excerpt: >
   experimental MELPA channels.
 ---
 [MELPA]: https://melpa.org
-[Emacs]: https://www.gnu.org/software/emacs
+[Emacs]: https://www.gnu.org/software/emacs/
 
 ## {{page.title}}
 

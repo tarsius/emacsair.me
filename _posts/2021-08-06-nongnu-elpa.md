@@ -30,5 +30,5 @@ For more information about Magit, see [https://magit.vc][home]
 and [these blog posts][campain-articles].
 
 [NonGNU Elpa]:      https://elpa.nongnu.org
-[campain-articles]: https://emacsair.me/2017/09/01/campaign-articles
+[campain-articles]: https://emacsair.me/2017/09/01/campaign-articles/
 [home]:             https://magit.vc

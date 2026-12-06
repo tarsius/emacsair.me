@@ -3,7 +3,7 @@ not work.  So parts of this have to by copy-pasted.  I am keeping
 this anyway, so that I have a list of all the used links in one
 or more of these articles.
 
-[Emacs]:        https://www.gnu.org/software/emacs
+[Emacs]:        https://www.gnu.org/software/emacs/
 [Git]:          https://git-scm.com
 [Magit]:        https://magit.vc
 
@@ -18,12 +18,12 @@ or more of these articles.
 [hn]:           https://example.com
 
 [homepage]:     https://magit.vc
-[about]:        https://magit.vc/about
-[blogposts]:    https://magit.vc/blogs
+[about]:        https://magit.vc/about/
+[blogposts]:    https://magit.vc/blogs/
 [manual]:       https://docs.magit.vc/magit/#Top
-[quotes]:       https://magit.vc/quotes
-[screencasts]:  https://magit.vc/screencasts
-[walk]:         https://magit.vc/screenshots
+[quotes]:       https://magit.vc/quotes/
+[screencasts]:  https://magit.vc/screencasts/
+[walk]:         https://magit.vc/screenshots/
 
 [Atomatigit]:   https://github.com/diiq/atomatigit#atomatigit
 [GitSavvy]:     https://github.com/divmain/GitSavvy#gitsavvy

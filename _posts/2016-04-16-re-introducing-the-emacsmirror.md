@@ -73,9 +73,9 @@ in [the manual][epkg-manual].
 
 <br/><br/>
 
-*Page [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+*Page [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 by    [Jonas Bernoulli](https://emacsair.me),
-image [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0)
+image [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/)
 by    [David Bygott](https://www.flickr.com/photos/davidbygott).*
 
 [mirrorhome]:     https://emacsmirror.org
@@ -84,13 +84,13 @@ by    [David Bygott](https://www.flickr.com/photos/davidbygott).*
 [Emacsorphanage]: https://github.com/emacsorphanage
 [epkgs]:          https://github.com/emacsmirror/epkgs
 [`epkg.el`]:      https://github.com/emacscollective/epkg
-[epkg-manual]:    https://docs.emacsmirror.org/epkg
+[epkg-manual]:    https://docs.emacsmirror.org/epkg/
 
-[borg-post]:      https://emacsair.me/2016/05/17/assimilate-emacs-packages-as-git-submodules
+[borg-post]:      /2016/05/17/assimilate-emacs-packages-as-git-submodules/
 [`borg.el`]:      https://github.com/emacscollective/borg
 
 [Emacs]: https://www.gnu.org/software/emacs/emacs.html
 [Git]:   https://git-scm.com
 
 [Melpa]: https://melpa.org
-[ell]:   http://damtp.cam.ac.uk/user/sje30/emacs/ell.html
+[ell]:   http://www.damtp.cam.ac.uk//user/sje30/emacs/ell.html
