@@ -7,7 +7,6 @@ excerpt: >
   I am excited to announce that we have finally added two new
   experimental MELPA channels.
 ---
-[rel-reddit]: https://old.reddit.com/r/emacs/comments/1umm2zp
 [MELPA]: https://melpa.org
 [Emacs]: https://www.gnu.org/software/emacs
 
@@ -349,5 +348,3 @@ and on MELPA and the Emacsmirror, and then some.  Donations by users
 of these packages and projects are my only income, so if you benefit
 from my work and can afford it, please consider making a
 contribution. — Thanks!
-
-<br/><br/>***Comments on [Reddit][rel-reddit].***
