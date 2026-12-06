@@ -1,19 +1,26 @@
 FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
 
-SERVE_ARGS = --drafts -P 4000
+JEKYLL      ?= jekyll
+
+PORT ?= 4000
+SERVE_ARGS = --drafts -P $(PORT)
 
 help:
 	$(info make build          - Build using jekyll)
 	$(info make serve          - Run a local jekyll server)
+	$(info make check-links    - Check links)
 	$(info make update-fonts   - Download updated fonts)
 	$(info make clean          - Remove build directory)
 	@echo
 
 build:
-	@jekyll build
+	@$(JEKYLL) build
 
 serve:
-	@jekyll serve
+	@$(JEKYLL) serve $(SERVE_ARGS)
+
+check-links:
+	@guix shell linkchecker -- linkchecker http://localhost:$(PORT) --check-extern
 
 update-fonts:
 	@mkdir -p assets/fonts
