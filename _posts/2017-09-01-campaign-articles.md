@@ -56,5 +56,3 @@ the following articles.
 Visit Magit's [homepage] for additional resources, including
 [screencasts], [blog posts][blogposts], [user testimonals][quotes],
 and the [manual].
-
-<br><br><br><br><br>
