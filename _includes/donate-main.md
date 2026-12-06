@@ -6,7 +6,7 @@
 	<a href="https://github.com/magit/forge">Forge</a>,
 	<a href="https://github.com/melpa/package-build">Package-Build</a>,<br>
 	<a href="https://melpa.org">Melpa</a>,
-	<a href="https://emacsmirror.net">Emacsmirror</a> and
+	<a href="https://emacsmirror.org">Emacsmirror</a> and
 	<a href="https://github.com/tarsius">my</a>
 	<a href="https://github.com/emacscollective">other</a>
 	<a href="https://github.com/magit">packages</a>.<br>

@@ -11,8 +11,8 @@ categories: [magit, magit-campaign]
 [ncurses]:      https://en.wikipedia.org/wiki/Ncurses
 
 [Atomatigit]:   https://github.com/diiq/atomatigit#atomatigit
-[GitSavvy]:     https://github.com/divmain/GitSavvy#gitsavvy
-[SublimeGit]:   https://sublimegit.readthedocs.io
+[GitSavvy]:     https://github.com/timbrel/GitSavvy#gitsavvy
+[SublimeGit]:   https://sublimegit.readthedocs.io/en/latest/
 [Vimagit]:      https://github.com/jreybert/vimagit#vimagit
 
 # Magit for non-Emacs users

@@ -5,24 +5,6 @@ date: 2017-09-01 16:31:00 +0200
 categories: [magit, magit-campaign]
 ---
 
-[a-visual]:     /2017/09/01/magit-walk-through#start
-
-[about]:      https://magit.vc/about
-[annou]:      https://emacsair.me
-[atomatigit]: https://github.com/diiq/atomatigit
-[emacs]:      https://www.gnu.org/software/emacs
-[git]:        https://git-scm.com
-[gitsavvy]:   https://github.com/divmain/GitSavvy
-[hn]:         https://example.com
-[home]:       https://magit.vc
-[kick]:       https://kickstarter.com/
-[manual]:     https://docs.magit.vc/magit/#Top
-[ncurses]:    https://en.wikipedia.org/wiki/Ncurses
-[quotes]:     https://magit.vc/quotes
-[sublimegit]: https://sublimegit.readthedocs.io/en/latest/index.html
-[vimagit]:    https://github.com/jreybert/vimagit
-[walk]:       https://magit.vc/screenshots
-
 # Magit, the magical Git interface
 
 ### Basic similarities and differences to other interfaces

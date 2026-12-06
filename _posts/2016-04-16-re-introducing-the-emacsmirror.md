@@ -19,7 +19,7 @@ this is done by mirroring the upstream Git repository, but if upstream
 uses something else, then the mirror nevertheless makes the package
 available as a Git repository.
 
-<img src="https://emacsmirror.net/assets/emacsmirror.png">
+<img src="https://emacsmirror.org/assets/emacsmirror.png">
 
 One primary purpose of the Emacsmirror is to provide a comprehensive
 list of available Emacs packages, including packages that have gone
@@ -69,7 +69,7 @@ have not made it into a release yet.~~ [Update: Epkg requires Emacs
 v25.1.]  Installation and usage instructions can be found
 in [the manual][epkg-manual].
 
-<img src="https://emacsmirror.net/assets/epkg.png">
+<img src="https://emacsmirror.org/assets/epkg.png">
 
 <br/><br/>
 
@@ -78,14 +78,13 @@ by    [Jonas Bernoulli](https://emacsair.me),
 image [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0)
 by    [David Bygott](https://www.flickr.com/photos/davidbygott).*
 
-[mirrorhome]:     https://emacsmirror.net
+[mirrorhome]:     https://emacsmirror.org
 [Emacsmirror]:    https://github.com/emacsmirror
 [Emacsattic]:     https://github.com/emacsattic
 [Emacsorphanage]: https://github.com/emacsorphanage
 [epkgs]:          https://github.com/emacsmirror/epkgs
-[issues]:         https://github.com/emacsmirror/p/issues/new
 [`epkg.el`]:      https://github.com/emacscollective/epkg
-[epkg-manual]:    https://emacsmirror.net/manual/epkg
+[epkg-manual]:    https://docs.emacsmirror.org/epkg
 
 [borg-post]:      https://emacsair.me/2016/05/17/assimilate-emacs-packages-as-git-submodules
 [`borg.el`]:      https://github.com/emacscollective/borg

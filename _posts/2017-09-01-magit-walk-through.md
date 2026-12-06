@@ -14,7 +14,7 @@ categories: [magit, magit-campaign]
 
 # A walk through the Magit interface
 
-This article demonstrates some of Magit's most essential features in
+This article demonstrates some of [Magit]'s most essential features in
 order to give you an impression of how the interface works.  It also
 hints at some of the design principles behind that interface.
 
@@ -383,9 +383,9 @@ described above.  For more information about these apply variants
 ## Arguments missing from popups
 
 If you noticed that the diff popup lacked your favorite argument, then
-fear not.  It is easy to add arguments to an existing popup,
-as [described](https://docs.magit.vc/magit-popup/Customizing-Existing-Popups.html) in
-the manual.
+fear not.  It is easy to add arguments to an existing popup, as
+described in the manual.  (*Edit: Magit-Popup has been replaced with
+Transient, see [Modifying Existing Transients](https://docs.magit.vc/transient/Modifying-Existing-Transients.html).
 
 Some arguments are missing because they are not actually required.
 `--cached` falls into that category; it's not needed because you

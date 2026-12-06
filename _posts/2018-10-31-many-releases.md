@@ -28,13 +28,13 @@ extension to `magit`.
 - Add support for Gitea, Gogs and Bitbucket.  `ghub.el` supports these
   forges directly, but also add new libraries `gtea.el`, `gogs.el` and
   `buck.el`, which provide convenience wrappers just like the existing
-  `glab.el`.  [#67](https://github.com/tarsius/ghub/issues/67)
+  `glab.el`.  [#67](https://github.com/magit/ghub/pull/67)
 
 - No longer split the repository into multiple Melpa packages.
   I.e. the `glab.el` library is now part of the `ghub` package.
 
 - Add support for automatic GraphQL unpagination.
-  [#68](https://github.com/tarsius/ghub/issues/68)
+  [#68](https://github.com/magit/ghub/pull/68)
 
   GraphQL was designed around the idea that you should be able to "ask
   for what you need and get exactly that".  Unfortunately this does not
@@ -70,9 +70,9 @@ extension to `magit`.
   information from that document.
 
 - Work around a bug in older Emacsen that prevented `auth-source` from
-  retrieving saved secrets.  [#64](https://github.com/tarsius/ghub/issues/64)
+  retrieving saved secrets.  [#64](https://github.com/magit/ghub/issues/64)
 
-- Deal with a chicken and egg problem concerning 2fa.  [#65](https://github.com/tarsius/ghub/issues/65)
+- Deal with a chicken and egg problem concerning 2fa.  [#65](https://github.com/magit/ghub/issues/65)
 
 - Add new `ghub-clear-caches` command because if things go wonky it is
   nice to know it isn't the cache.
@@ -83,7 +83,7 @@ extension to `magit`.
 
 - Add new `ghub-graphql-rate-limit` function.
 
-## [Closql](https://github.com/emacscollective/closql) v1.0.0
+## [Closql](https://github.com/magit/closql) v1.0.0
 
 This library was written for `epkg`.  The upcoming `forge` package, an
 important extension to `magit`, also uses it.  This release, `v1.0.0`

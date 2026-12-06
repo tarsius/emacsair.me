@@ -9,7 +9,7 @@ excerpt: I am excited to announce new releases of many of my packages.
 I have releases new versions of many of my packages:
 [auto-compile](https://github.com/emacscollective/auto-compile) 1.5.2,
 [borg](https://github.com/emacscollective/borg) 3.1.2,
-[closql](https://github.com/emacscollective/closql) 1.0.1,
+[closql](https://github.com/magit/closql) 1.0.1,
 [elx](https://github.com/emacscollective/elx) 1.2.9,
 [emir](https://github.com/emacscollective/emir) 2.4.0,
 [epkg](https://github.com/emacscollective/epkg) 3.2.2,
@@ -113,13 +113,13 @@ these changes.
 I also performed some other maintenance tasks.
 
 - Most importantly this blog, as well as [magit.vc](https://magit.vc)
-  and [emacsmirror.net](https://emacsmirror.net) no longer fetch fonts
+  and [emacsmirror.org](https://emacsmirror.org) no longer fetch fonts
   from Google Fonts.  Sorry it took so long.  What finally got me to
   do it is that I just accepted a $250 donation from Google, which
   brings me to the next topic.
 
 - I have been accepted to the [Github
-  Sponsors](https://help.github.com/en/github/supporting-the-open-source-community-with-github-sponsors/about-github-sponsors)
+  Sponsors](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors)
   program about two months ago.  After a quick start new sponsors have
   become much rarer lately, so I decided to do some marketing.  In my
   experience many users are happy to donate, but need a few friendly

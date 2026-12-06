@@ -166,10 +166,10 @@ created such a starter-git, named [`emacs.g`].]
 [20160416]:       /2016/04/16/re-introducing-the-emacsmirror
 
 [repo]:           https://github.com/emacscollective/borg
-[manual]:         https://emacsmirror.net/manual/borg 
+[manual]:         https://docs.emacsmirror.org/borg
 
-[`auto-compile`]: https://github.com/tarsius/auto-compile
+[`auto-compile`]: https://github.com/emacscollective/auto-compile
 [`emacs.g`]:      https://github.com/emacscollective/emacs.g
 [`epkg`]:         https://github.com/emacscollective/epkg
-[`use-package`]:  https://github.com/jwiegley/use-package
+[`use-package`]:  https://www.gnu.org/software/emacs/manual/html_node/use-package/index.html
 [magit]:          https://github.com/magit/magit
