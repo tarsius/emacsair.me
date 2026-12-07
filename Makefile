@@ -1,17 +1,19 @@
-FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
+DOMAIN       = emacsair.me
+TARGET       = $(subst .,_,$(DOMAIN)):
 
 JEKYLL      ?= jekyll
+PORT        ?= 4000
+SERVE_ARGS  ?= -P $(PORT)
 
-PORT ?= 4000
-SERVE_ARGS = --drafts -P $(PORT)
+FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
 
 help:
-	$(info make build          - Build using jekyll)
-	$(info make serve          - Run a local jekyll server)
-	$(info make check-links    - Check links)
-	$(info make update-fonts   - Download updated fonts)
-	$(info make clean          - Remove build directory)
-	@echo
+	$(info make build          -- Build using jekyll)
+	$(info make serve          -- Run local jekyll server)
+	$(info make check-links    -- Check links)
+	$(info make update-fonts   -- Download updated fonts)
+	$(info make clean          -- Remove build directory)
+	@true
 
 build:
 	@$(JEKYLL) build
